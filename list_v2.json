@@ -992,16 +992,53 @@
             }
           ],
           "audioProfile": {
-            "bass": 0.7789999842643738,
-            "brightness": 0.4050000011920929,
-            "energy": 0.8339999914169312,
+            "bass": 0.779,
+            "brightness": 0.405,
+            "energy": 0.666,
             "mood": "active",
-            "pulse": 0.4670000076293946,
-            "tempo": 126.3000030517578
+            "pulse": 0.467,
+            "tempo": 126.3,
+            "timbre": [
+              0.338,
+              0.459,
+              0.227,
+              0.357,
+              0.14,
+              -0.106,
+              -0.164,
+              -0.171,
+              -0.139,
+              -0.101,
+              -0.302,
+              -0.538
+            ],
+            "v": 2,
+            "vocal": 0.916
           },
           "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000001.jpg",
           "durationMs": 193438,
-          "title": "Фанк"
+          "genres": [
+            "local-indie"
+          ],
+          "language": "russian",
+          "r128": {
+            "i": -5.8,
+            "tp": 0.5
+          },
+          "similarArtists": [
+            "5399221",
+            "6721519",
+            "2419090",
+            "6371054",
+            "6407566",
+            "833264",
+            "4774224",
+            "4669403",
+            "5546028",
+            "4572203"
+          ],
+          "title": "Фанк",
+          "year": 2012
         },
         "9000000020": {
           "artists": [
