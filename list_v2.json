@@ -152,6 +152,18 @@
       },
       "artists": {},
       "artistsInsertions": {
+        "11067300": {
+          "albums": [],
+          "tracks": [
+            "92075105"
+          ]
+        },
+        "13346029": {
+          "albums": [],
+          "tracks": [
+            "92075105"
+          ]
+        },
         "3315646": {
           "albums": [
             "32962851"
@@ -2623,6 +2635,20 @@
           ],
           "title": "Гори",
           "year": 2012
+        },
+        "92075105": {
+          "artists": [
+            {
+              "id": 11067300,
+              "name": "shadowraze"
+            },
+            {
+              "id": 13346029,
+              "name": "babyswishh1"
+            }
+          ],
+          "durationMs": 131631,
+          "title": "psiblades"
         }
       },
       "tracksStorages": [
@@ -2815,6 +2841,10 @@
             "9000000047": {
               "durationMs": 144680,
               "url": "9000000047"
+            },
+            "92075105": {
+              "durationMs": 131631,
+              "url": "92075105"
             }
           },
           "urlTemplate": "https://github.com/tune-music/tune-catalog-data/releases/download/audio-1/%%.mp3"
