@@ -207,7 +207,13 @@
           "year": 2025
         }
       },
-      "artists": {},
+      "artists": {
+        "90000001": {
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/ar-90000001.jpg",
+          "description": "Сатирический и комедийный музыкальный проект, работающий преимущественно в жанрах хардбасс, электроника и пародийный рэп",
+          "name": "RGP"
+        }
+      },
       "artistsInsertions": {
         "11067300": {
           "albums": [],
