@@ -164,6 +164,22 @@
             ]
           ],
           "year": 2024
+        },
+        "900000006": {
+          "artists": [
+            {
+              "id": 23300354,
+              "name": "тёмный принц"
+            }
+          ],
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000006.jpg",
+          "title": "project 1",
+          "volumes": [
+            [
+              "9000000049"
+            ]
+          ],
+          "year": 2024
         }
       },
       "artists": {},
@@ -182,10 +198,12 @@
         },
         "23300354": {
           "albums": [
-            "900000005"
+            "900000005",
+            "900000006"
           ],
           "tracks": [
-            "9000000048"
+            "9000000048",
+            "9000000049"
           ]
         },
         "3315646": {
@@ -2718,6 +2736,64 @@
           "title": "erdtree",
           "year": 2024
         },
+        "9000000049": {
+          "artists": [
+            {
+              "id": 23300354,
+              "name": "тёмный принц"
+            }
+          ],
+          "audioProfile": {
+            "bass": 1.0,
+            "brightness": 0.208,
+            "energy": 0.684,
+            "mood": "active",
+            "pulse": 0.978,
+            "tempo": 104.3,
+            "timbre": [
+              0.335,
+              0.216,
+              0.188,
+              0.242,
+              0.141,
+              0.249,
+              -0.138,
+              0.156,
+              -0.114,
+              -0.225,
+              -0.49,
+              -0.564
+            ],
+            "v": 2,
+            "vocal": 1.0
+          },
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000006.jpg",
+          "durationMs": 111452,
+          "genres": [
+            "rusrap",
+            "rap",
+            "alternative"
+          ],
+          "language": "russian",
+          "r128": {
+            "i": -8.7,
+            "tp": 1.5
+          },
+          "similarArtists": [
+            "13992820",
+            "24322167",
+            "16946584",
+            "21198251",
+            "20838374",
+            "8720573",
+            "16984940",
+            "17425572",
+            "10213190",
+            "8257520"
+          ],
+          "title": "project 1",
+          "year": 2024
+        },
         "92075105": {
           "artists": [
             {
@@ -2927,6 +3003,10 @@
             "9000000048": {
               "durationMs": 90419,
               "url": "9000000048"
+            },
+            "9000000049": {
+              "durationMs": 111452,
+              "url": "9000000049"
             },
             "92075105": {
               "durationMs": 131631,
