@@ -3,7 +3,7 @@
   "maxSyntheticIds": {
     "album": 900000008,
     "artist": 90000001,
-    "track": 9000000052
+    "track": 9000000053
   },
   "sources": [
     {
@@ -216,7 +216,11 @@
           ],
           "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000008.jpg",
           "title": "ТЫ МНЕ ДАШЬ",
-          "volumes": [],
+          "volumes": [
+            [
+              "9000000053"
+            ]
+          ],
           "year": 2019
         }
       },
@@ -360,7 +364,9 @@
           "albums": [
             "900000008"
           ],
-          "tracks": []
+          "tracks": [
+            "9000000053"
+          ]
         }
       },
       "playlists": {},
@@ -2940,6 +2946,64 @@
           "title": "Крипипасты",
           "year": 2025
         },
+        "9000000053": {
+          "artists": [
+            {
+              "id": 90000001,
+              "name": "RPG"
+            }
+          ],
+          "audioProfile": {
+            "bass": 0.97,
+            "brightness": 0.183,
+            "energy": 0.676,
+            "mood": "active",
+            "pulse": 0.848,
+            "tempo": 141.2,
+            "timbre": [
+              0.406,
+              0.43,
+              0.369,
+              0.252,
+              0.011,
+              0.013,
+              -0.094,
+              -0.276,
+              -0.171,
+              -0.302,
+              -0.178,
+              -0.462
+            ],
+            "v": 2,
+            "vocal": 0.577
+          },
+          "contentWarning": "explicit",
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000008.jpg",
+          "durationMs": 180271,
+          "genres": [
+            "foreignrap",
+            "punk"
+          ],
+          "language": "russian",
+          "r128": {
+            "i": -7.7,
+            "tp": 1.4
+          },
+          "similarArtists": [
+            "5824240",
+            "5934411",
+            "7933627",
+            "4998321",
+            "3313381",
+            "5053856",
+            "5506723",
+            "5754884",
+            "3183564",
+            "6031368"
+          ],
+          "title": "ТЫ МНЕ ДАШЬ",
+          "year": 2019
+        },
         "92075105": {
           "artists": [
             {
@@ -3162,6 +3226,11 @@
               "durationMs": 136803,
               "url": "9000000050"
             },
+            "9000000053": {
+              "durationMs": 180271,
+              "rev": "eb737a9076446acb-6e1006",
+              "url": "9000000053"
+            },
             "92075105": {
               "durationMs": 131631,
               "url": "92075105"
@@ -3173,6 +3242,7 @@
     }
   ],
   "trackRedirects": {
+    "9000000051": "9000000053",
     "9000000052": "29863097"
   },
   "version": 2
