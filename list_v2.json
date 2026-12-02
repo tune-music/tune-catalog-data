@@ -141,6 +141,7 @@
               "name": "Валентин Стрыкало"
             }
           ],
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000004.jpg",
           "title": "Гори",
           "volumes": [
             [
@@ -2666,6 +2667,7 @@
             "v": 2,
             "vocal": 0.525
           },
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000004.jpg",
           "durationMs": 144680,
           "genres": [
             "local-indie"
