@@ -185,6 +185,22 @@
             ]
           ],
           "year": 2024
+        },
+        "900000007": {
+          "artists": [
+            {
+              "id": 13992820,
+              "name": "madk1d"
+            }
+          ],
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000007.jpg",
+          "title": "Крипипасты",
+          "volumes": [
+            [
+              "9000000050"
+            ]
+          ],
+          "year": 2025
         }
       },
       "artists": {},
@@ -199,6 +215,14 @@
           "albums": [],
           "tracks": [
             "92075105"
+          ]
+        },
+        "13992820": {
+          "albums": [
+            "900000007"
+          ],
+          "tracks": [
+            "9000000050"
           ]
         },
         "16946584": {
@@ -2812,6 +2836,64 @@
           "title": "project 1",
           "year": 2024
         },
+        "9000000050": {
+          "artists": [
+            {
+              "id": 13992820,
+              "name": "madk1d"
+            }
+          ],
+          "audioProfile": {
+            "bass": 1.0,
+            "brightness": 0.085,
+            "energy": 0.597,
+            "mood": "active",
+            "pulse": 0.236,
+            "tempo": 126.3,
+            "timbre": [
+              0.571,
+              0.289,
+              0.326,
+              0.259,
+              0.009,
+              -0.009,
+              -0.073,
+              -0.231,
+              -0.161,
+              -0.257,
+              -0.302,
+              -0.419
+            ],
+            "v": 2,
+            "vocal": 0.241
+          },
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000007.jpg",
+          "durationMs": 136803,
+          "genres": [
+            "rusrap",
+            "alternative",
+            "rusrock"
+          ],
+          "language": "russian",
+          "r128": {
+            "i": -5.5,
+            "tp": 3.4
+          },
+          "similarArtists": [
+            "24322167",
+            "23300354",
+            "16946584",
+            "21198251",
+            "20838374",
+            "8720573",
+            "10213190",
+            "16984940",
+            "8262943",
+            "19009067"
+          ],
+          "title": "Крипипасты",
+          "year": 2025
+        },
         "92075105": {
           "artists": [
             {
@@ -3025,6 +3107,10 @@
             "9000000049": {
               "durationMs": 111452,
               "url": "9000000049"
+            },
+            "9000000050": {
+              "durationMs": 136803,
+              "url": "9000000050"
             },
             "92075105": {
               "durationMs": 131631,
