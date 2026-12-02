@@ -148,6 +148,22 @@
             ]
           ],
           "year": 2012
+        },
+        "900000005": {
+          "artists": [
+            {
+              "id": 23300354,
+              "name": "тёмный принц"
+            }
+          ],
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000005.jpg",
+          "title": "erdtree",
+          "volumes": [
+            [
+              "9000000048"
+            ]
+          ],
+          "year": 2024
         }
       },
       "artists": {},
@@ -162,6 +178,14 @@
           "albums": [],
           "tracks": [
             "92075105"
+          ]
+        },
+        "23300354": {
+          "albums": [
+            "900000005"
+          ],
+          "tracks": [
+            "9000000048"
           ]
         },
         "3315646": {
@@ -2636,6 +2660,64 @@
           "title": "Гори",
           "year": 2012
         },
+        "9000000048": {
+          "artists": [
+            {
+              "id": 23300354,
+              "name": "тёмный принц"
+            }
+          ],
+          "audioProfile": {
+            "bass": 1.0,
+            "brightness": 0.046,
+            "energy": 0.526,
+            "mood": "active",
+            "pulse": 0.195,
+            "tempo": 114.3,
+            "timbre": [
+              0.338,
+              0.217,
+              0.184,
+              0.252,
+              0.069,
+              0.166,
+              0.322,
+              -0.071,
+              -0.289,
+              -0.311,
+              -0.308,
+              -0.57
+            ],
+            "v": 2,
+            "vocal": 0.387
+          },
+          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/a-900000005.jpg",
+          "durationMs": 90419,
+          "genres": [
+            "rusrap",
+            "rap",
+            "alternative"
+          ],
+          "language": "russian",
+          "r128": {
+            "i": -7.1,
+            "tp": 1.7
+          },
+          "similarArtists": [
+            "13992820",
+            "24322167",
+            "16946584",
+            "21198251",
+            "20838374",
+            "8720573",
+            "16984940",
+            "17425572",
+            "10213190",
+            "8257520"
+          ],
+          "title": "erdtree",
+          "year": 2024
+        },
         "92075105": {
           "artists": [
             {
@@ -2841,6 +2923,10 @@
             "9000000047": {
               "durationMs": 144680,
               "url": "9000000047"
+            },
+            "9000000048": {
+              "durationMs": 90419,
+              "url": "9000000048"
             },
             "92075105": {
               "durationMs": 131631,
