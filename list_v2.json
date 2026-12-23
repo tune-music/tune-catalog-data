@@ -8,6 +8,31 @@
   "sources": [
     {
       "albums": {
+        "18298826": {
+          "artists": [
+            {
+              "id": 3313381,
+              "name": "ЛСП"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/4388221/0705bde7.a.18298826-1/%%",
+          "title": "ЁП",
+          "volumes": [
+            [
+              "25427164",
+              "25427165",
+              "25427166",
+              "25427168",
+              "25427169",
+              "25427170",
+              "25427171",
+              "25427172",
+              "25427173",
+              "9000000055"
+            ]
+          ],
+          "year": 2014
+        },
         "32962851": {
           "artists": [
             {
@@ -295,7 +320,9 @@
           ]
         },
         "3313381": {
-          "albums": [],
+          "albums": [
+            "18298826"
+          ],
           "tracks": [
             "9000000055"
           ]
@@ -3130,7 +3157,8 @@
             "v": 2,
             "vocal": 0.885
           },
-          "coverUri": "https://cdn.jsdelivr.net/gh/tune-music/tune-catalog-data@main/covers/t-9000000055.jpg",
+          "contentWarning": "explicit",
+          "coverUri": "avatars.yandex.net/get-music-content/4388221/0705bde7.a.18298826-1/%%",
           "durationMs": 239177,
           "genres": [
             "rusrap"
